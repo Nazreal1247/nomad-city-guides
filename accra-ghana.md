@@ -1,4 +1,4 @@
-# Accra, Ghana - Complete Digital Nomad City Guide
+# 🇬🇭 Accra, Ghana - Complete Digital Nomad City Guide
 
 ## 🌟 Overview
 
@@ -416,4 +416,5 @@ The digital nomad and expat community in Accra is growing steadily, with around 
 
 **Infrastructure Limitations:**
 - Inconsistent electricity supply (frequent outages)
+
 - Water supply
